@@ -1,349 +1,349 @@
 @odata.etag,ItemInternalId,Business Area,Month,Input 1,Input 2,Achieved,Projection,Backlog %,Backlog Units,Target need to achive,Excess,Backlog Units ( Per day ),Target need to achive ( per day ),Daily total Target
-,fe9fa06d-ceab-4c70-add9-53afc6ba20d6,Retail Target Achievement – BMW,Jan'26,160,150,106.666666666667,100,0,0,0,10,0,0,0
-,4d8bd5e7-eebc-45e5-97d0-4dc6f6d7ff8d,Retail Target Achievement – BMW,Feb'26,133,150,88.6666666666667,100,0.113333333333333,15.0733333333333,17,0,1.37030303030303,1.54545454545455,2.91575757575758
-,80a5fe02-b42a-4d70-a651-292636570e1f,Retail Target Achievement – BMW,Mar'26,140,150,93.3333333333333,100,0.0666666666666667,9.33333333333334,10,0,1,0.909090909090909,1.90909090909091
-,8960afc5-78fe-42c1-9c1d-1b1c1b98d560,Retail Target Achievement – BMW,Apr'26,160,150,106.666666666667,100,0,0,0,10,0,0,0
-,cbbc80fc-8983-4db6-bc7a-40a3e0a1ddf9,Retail Target Achievement – BMW,May'26,177,150,118,100,0,0,0,27,0,0,0
-,b227f75c-cde5-4826-b774-52256549feb1,Retail Target Achievement – BMW,Jun'26,182,150,121.333333333333,100,0,0,0,32,0,0,0
-,e17c1c9d-1595-4ad8-9111-b0b18cb6f27c,Retail Target Achievement – BMW,Jul'26,187,150,124.666666666667,100,0,0,0,37,0,0,0
-,5c48df57-0a9c-404b-be03-888615a91682,Retail Target Achievement – BMW,Aug'26,300,170,176.470588235294,100,0,0,0,130,0,0,0
-,25f2ca46-beb6-462a-a16e-d892355cb3f6,Retail Target Achievement – BMW,Sept'26,320,180,177.777777777778,100,0,0,0,140,0,0,0
-,afa8a0b6-38e7-4ea9-bcee-e466d4e9da0b,Retail Target Achievement – BMW,Oct'26,340,210,161.904761904762,100,0,0,0,130,0,0,0
-,ecef6922-b5f4-4357-b737-370b5d194c9b,Retail Target Achievement – BMW,Nov'26,360,181,198.895027624309,100,0,0,0,179,0,0,0
-,b58694fd-f6b7-4581-98a0-3ba193458bad,Retail Target Achievement – BMW,Dec'26,380,323,117.647058823529,100,0,0,0,57,0,0,0
-,ef482164-6bd5-4a2d-b115-aa5d2737c5ae,MB Index,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,cfb11a0b-0ebd-483b-81ee-17653879d4f4,MB Index,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,2663e6d0-d161-4f81-9ca5-82f698e9cd6f,MB Index,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,da42f0f0-46fa-4fe1-bb5a-904fb183d8b6,MB Index,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,9928a0ef-7148-45ba-b8f2-7bbbc99481b7,MB Index,May'26,0,0,0,0,0,0,0,0,0,0,0
-,69b35aed-a1ba-4a73-89a7-46d065fe96e5,MB Index,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,61953c60-f14a-4e20-b8d0-be4ef6fb4067,MB Index,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,ceea64e6-55fa-49f2-9631-f642a2db1785,MB Index,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,211fb179-4734-4f3e-b783-1e5b5e5deea7,MB Index,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,dd4cce2c-d133-4ad9-8d07-a9c1d593dd53,MB Index,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,da3e6370-567c-4257-82f1-e5c660a8a2a8,MB Index,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,b447e56b-c99d-4c72-8d82-ad4d3ca04cda,MB Index,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,858db2c6-976e-4f49-81b5-3c811ef8f6ac,MB Index (Non UKL),Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,da57af6f-60da-4eb0-b27d-0e7d92546d80,MB Index (Non UKL),Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,db42e267-ef74-4467-b8ea-44351901d9e4,MB Index (Non UKL),Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,9dfe3d24-4d41-4f3e-9549-3656cdcacd25,MB Index (Non UKL),Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,f766d55e-5eef-428c-b967-ed716893cdec,MB Index (Non UKL),May'26,0,0,0,0,0,0,0,0,0,0,0
-,de901311-a574-4e81-9c66-b8f6565b67ca,MB Index (Non UKL),Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,c29e7c18-3ab1-4d89-a7c9-1b211089b122,MB Index (Non UKL),Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,f91db69e-a96a-4198-851c-2d50908eb38b,MB Index (Non UKL),Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,f809d6a1-6a6c-4af2-b293-7fa01569d8e8,MB Index (Non UKL),Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,fb5ab6b2-e005-447b-9ca1-fe24de7b1c75,MB Index (Non UKL),Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,616ae970-7ac2-46c4-82de-9f2c63dcf998,MB Index (Non UKL),Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,c99c2a42-3570-44cb-a33e-2fd86d9ca3ee,MB Index (Non UKL),Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,15329cfa-d1c9-41cf-abbd-bcc03e534164,Corporate Sales Penetration,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,abc13553-12fb-47ff-8dc7-8eee0db64c01,Corporate Sales Penetration,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,cd622162-0b82-4f58-9aa1-59332094ae1b,Corporate Sales Penetration,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,02ec0368-2b5e-4b43-a0c0-0c08899c96c6,Corporate Sales Penetration,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,636609bd-c5c1-4ad5-8420-145c22111ad7,Corporate Sales Penetration,May'26,0,0,0,0,0,0,0,0,0,0,0
-,0ff57d2a-e4b3-4d62-8286-1d3ed7e26e67,Corporate Sales Penetration,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,a4abb3a9-d9ec-418f-b435-7e483137fec1,Corporate Sales Penetration,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,a859c5eb-1ed7-4d03-99ad-42b3b066565d,Corporate Sales Penetration,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,e204adba-e502-475b-bef5-9d10557ccb6e,Corporate Sales Penetration,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,f122bf7d-8e9f-4e7c-a4f7-60292de40d6b,Corporate Sales Penetration,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,95a2e979-3079-4b5f-96ae-7411869a3c6e,Corporate Sales Penetration,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,69b7949a-4d21-487a-a13d-9ccf3c6a2f12,Corporate Sales Penetration,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,19edf611-5031-477f-9dd1-cf2eaf4e3002,BMW to BMW Trade-In,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,02280057-f86a-4126-bfae-e7a462c2295c,BMW to BMW Trade-In,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,5feca13a-a48c-496a-894f-41e974f6c3cb,BMW to BMW Trade-In,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,cc6f653b-3a3a-4336-a99b-fe6a4c397451,BMW to BMW Trade-In,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,1c3cba26-95c0-4a2e-9608-9d47f3d386ca,BMW to BMW Trade-In,May'26,0,0,0,0,0,0,0,0,0,0,0
-,27956346-f7bb-40a1-84a7-8cc8ae942426,BMW to BMW Trade-In,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,6689b6a0-3015-46e7-9a7e-84deb84b7ee8,BMW to BMW Trade-In,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,5136d343-bddc-4862-981e-5ad25c01f8b0,BMW to BMW Trade-In,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,1187d984-3efa-43c3-b545-b1c71ac9c38f,BMW to BMW Trade-In,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,af3b5d19-098a-4ec0-8371-6abf777b9d0c,BMW to BMW Trade-In,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,4001127d-b952-456a-abde-c55e1c5ab449,BMW to BMW Trade-In,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,21986406-0c30-4f18-aa51-85154444979c,BMW to BMW Trade-In,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,f7aa320e-7ae1-4e8a-8595-d2ec0596c5e2,BPS Retail to New Car Ratio,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,8fb6b855-0daf-44f9-b79a-5d8caa16be20,BPS Retail to New Car Ratio,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,2c981383-4b01-4c4f-8c6d-3665710656e0,BPS Retail to New Car Ratio,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,05921b31-4bcf-4ef6-be21-f0ca3b54dfbf,BPS Retail to New Car Ratio,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,93b88a1a-5a78-434d-a2a3-106fcdd78cb4,BPS Retail to New Car Ratio,May'26,0,0,0,0,0,0,0,0,0,0,0
-,e2f3bdb5-ecf9-4978-b203-45fab7481bb3,BPS Retail to New Car Ratio,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,2c9ebe8c-0a8e-4426-ab4d-bb6f3a390278,BPS Retail to New Car Ratio,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,6d8ec903-8de1-44d2-a97f-d6cd36863e78,BPS Retail to New Car Ratio,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,e009636e-5ab6-4612-9aac-5d280efa40b9,BPS Retail to New Car Ratio,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,5a394216-25a5-4bdf-bd2d-3cb829e4bb7f,BPS Retail to New Car Ratio,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,964d6f95-a46d-4d6d-8805-f4346560b8e4,BPS Retail to New Car Ratio,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,b97e8734-078b-42b9-840a-fa8a80e10520,BPS Retail to New Car Ratio,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,70717781-fc74-4cdc-a18a-c0297ca48377,Customer Pay,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,3f8d0704-e455-41bf-a064-2c81f3c06dc5,Customer Pay,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,b4124f24-d53f-4c68-bec9-888553e0a788,Customer Pay,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,f4eaa5ff-c1c4-4b1a-a162-9206cd7ec6cc,Customer Pay,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,53a7a14a-7017-455f-b08e-c8ab157f29c0,Customer Pay,May'26,0,0,0,0,0,0,0,0,0,0,0
-,a78a8c51-7299-4559-8b8b-770712b0f114,Customer Pay,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,f20fb1d2-1e1c-440e-88fc-8c042e9fd360,Customer Pay,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,d471a600-0ab6-4032-9997-183092b38dcb,Customer Pay,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,d425fdcf-b4ba-4dfd-bccf-6e88d83cf96a,Customer Pay,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,41e50d0d-d907-4a8c-a2d0-a35b405ce822,Customer Pay,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,b2d5ba9e-f614-498a-a9d7-f5e3124d58b2,Customer Pay,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,d3afba8c-c5d1-46fc-a430-b3be28a15eb7,Customer Pay,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,16e72d52-04da-4ca8-a8a1-dc2a2d5928c0,"Parts (PC 5,8,9) Value per Throughput",Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,f92d9e06-8c5c-4d3d-bb40-3f7f8b87eeac,"Parts (PC 5,8,9) Value per Throughput",Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,b99170b3-6501-43c9-9423-46843ede314c,"Parts (PC 5,8,9) Value per Throughput",Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,5b1ea5d7-f72c-4291-9889-3ce2b08adbdd,"Parts (PC 5,8,9) Value per Throughput",Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,f9f0c629-b2c6-402f-8e77-ddaaa635058f,"Parts (PC 5,8,9) Value per Throughput",May'26,0,0,0,0,0,0,0,0,0,0,0
-,aa959715-06be-4be9-a117-2060ecec4cc8,"Parts (PC 5,8,9) Value per Throughput",Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,1545f4c0-c5f5-449c-bb54-122b134c0e78,"Parts (PC 5,8,9) Value per Throughput",Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,53848e05-7a2a-41b1-bb97-956bf22f3baf,"Parts (PC 5,8,9) Value per Throughput",Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,511d1d56-1bc7-4fc1-a46f-bd81b38cbb0d,"Parts (PC 5,8,9) Value per Throughput",Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,3d2d3f65-3e0f-44da-9440-c64c1f3abf12,"Parts (PC 5,8,9) Value per Throughput",Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,eff82450-d800-4cc1-8066-6141f50baa4f,"Parts (PC 5,8,9) Value per Throughput",Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,e10acde1-ef9c-48d7-ae4d-debfe7a52ba8,"Parts (PC 5,8,9) Value per Throughput",Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,3f4dd65d-2271-463c-98da-cdc751e5a9e5,Accessories (PC 3&7) Value per New Car,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,0e1c91f2-e7c7-4c30-a081-2fda344a788e,Accessories (PC 3&7) Value per New Car,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,67d2a9a0-f4a2-49d0-9540-6eb82f36b2f1,Accessories (PC 3&7) Value per New Car,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,4b2cbcd5-bee5-45ee-819a-6586c92444af,Accessories (PC 3&7) Value per New Car,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,7b0519e4-1c85-45a9-a5de-c04763e8cf0d,Accessories (PC 3&7) Value per New Car,May'26,0,0,0,0,0,0,0,0,0,0,0
-,443090ce-6109-4ace-9c71-87bcb6078567,Accessories (PC 3&7) Value per New Car,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,f270815d-66bd-4441-b7f5-77757aad66dd,Accessories (PC 3&7) Value per New Car,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,ddd56eb9-87aa-4a3f-a033-410193434b5d,Accessories (PC 3&7) Value per New Car,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,f458536f-50f6-41da-9c92-8a75d4bd69dd,Accessories (PC 3&7) Value per New Car,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,19c8daa7-a6c9-4fa4-8a67-30c898adacf6,Accessories (PC 3&7) Value per New Car,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,22a40c2c-71df-4b41-9eec-84fc4a208922,Accessories (PC 3&7) Value per New Car,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,e76af73d-f7b6-4d22-975a-062dc3a67c6a,Accessories (PC 3&7) Value per New Car,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,85ced21a-9f79-4346-9841-1e0fbe4de0f1,PSV Watch Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,4c5aeec6-529e-4507-b04e-4428daefc8ac,PSV Watch Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,4cb0e02e-a8ab-4be4-a835-02a59451818b,PSV Watch Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,1bc16656-d847-4a18-bd59-c097980f78e7,PSV Watch Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,3288b245-0a63-4bcd-b068-0542db881e59,PSV Watch Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
-,68cbba73-a1d8-409e-8a90-b1d5f3373cc5,PSV Watch Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,152250a2-77e9-4b71-9604-c03ad6cf9a47,PSV Watch Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,0c70b492-fdd4-45e5-a51b-b18dc42a33d7,PSV Watch Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,e8291c45-69d5-4967-8d13-2d8d9e38cf4b,PSV Watch Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,ad3a58ac-2218-493e-b3a0-a38a13b0d386,PSV Watch Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,7fdd2a61-1380-46ed-9c67-629b785ddfb6,PSV Watch Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,f509fbcd-9138-46e9-9f67-4a7094c1c7f1,PSV Watch Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,3b065a25-2045-4dc5-ad99-727233fd0a93,Net Promoter Score – BMW Sales,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,9a52c699-2f62-47e8-84eb-6e0f076960e1,Net Promoter Score – BMW Sales,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,640bf5ee-b5ed-4a67-bf9f-5224b448fb10,Net Promoter Score – BMW Sales,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,92f5a2b8-038c-4547-a7d4-fae3d2cfd495,Net Promoter Score – BMW Sales,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,8fb06e10-6afe-47e4-9153-4ca72a4267bd,Net Promoter Score – BMW Sales,May'26,0,0,0,0,0,0,0,0,0,0,0
-,2df4d5a1-1487-4472-a14e-ed467f5b71e6,Net Promoter Score – BMW Sales,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,6be5a82d-aca0-4b78-8b17-c54f12e496a3,Net Promoter Score – BMW Sales,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,ed1f8341-90b5-4f02-8baf-cc64fdd26f00,Net Promoter Score – BMW Sales,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,0d36dddd-29e1-469a-a4ee-125577cf97a5,Net Promoter Score – BMW Sales,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,aac54c75-2302-471b-915b-66864d49dfc1,Net Promoter Score – BMW Sales,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,8d3a8963-7831-4c32-9b42-a9abc72b2827,Net Promoter Score – BMW Sales,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,9241365f-02d8-4608-bc4f-5dc1b4083011,Net Promoter Score – BMW Sales,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,5874b68a-cc41-422d-a081-6a62555e6443,Net Promoter Score – BMW Service,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,3f525de4-f633-44f2-a7c7-81b57e2ade26,Net Promoter Score – BMW Service,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,939a28f9-854a-4217-9e35-76731fd6bb08,Net Promoter Score – BMW Service,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,aa86997a-b6b3-47b0-bd7a-0a4b05b7d2cc,Net Promoter Score – BMW Service,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,f1063274-a67b-494f-814b-e32da1fce5d6,Net Promoter Score – BMW Service,May'26,0,0,0,0,0,0,0,0,0,0,0
-,df9b9aec-adc2-4f97-ab0b-691dd8418cfa,Net Promoter Score – BMW Service,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,64ebd838-397c-40dd-8dbd-45772251fcf9,Net Promoter Score – BMW Service,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,6f4fbaef-bb19-416b-b65c-41de530b5b13,Net Promoter Score – BMW Service,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,7a3b6b0c-3bd4-41cf-b84b-0ee3dcbe8feb,Net Promoter Score – BMW Service,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,cffb0d27-4a97-4e89-898d-fd5492a26196,Net Promoter Score – BMW Service,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,a1040c31-3c8a-4aed-8b9b-f71f30bd147c,Net Promoter Score – BMW Service,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,34fe8d58-37d0-40cf-aff4-7f8913f6d3c9,Net Promoter Score – BMW Service,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,ced4e9b5-9d91-403d-a730-6152a213a64d,Customer Retention,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,c8ed75a0-e12a-4387-a0ba-f3a2fbef52f4,Customer Retention,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,6811b137-94d6-463c-90d5-ae92a0da9f91,Customer Retention,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,2bead7e5-a416-44fd-92c6-b1c965ad9288,Customer Retention,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,deb57086-b3ef-4e93-b33d-bc2257d976e0,Customer Retention,May'26,0,0,0,0,0,0,0,0,0,0,0
-,2434625f-a282-40e3-b552-d59e2bee70b0,Customer Retention,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,fe1eb2e1-2748-4829-84c0-bfa9cb801995,Customer Retention,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,586424ff-01c1-44d6-8492-3d09eabdafd3,Customer Retention,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,feb6894a-c91c-49e2-8015-c034eb56bd95,Customer Retention,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,3a298756-bdea-4698-8c5b-ad6cd44528a0,Customer Retention,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,49eba124-7535-4ef6-aca0-03b5d3f95d8d,Customer Retention,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,adbb8faa-e93f-4339-aa49-bb4e0dd1a47e,Customer Retention,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,8ba142b9-ac84-4a22-89a7-9001f15be1b4,Complaints per Throughput,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,595d4286-1c57-442c-a338-18966cecd764,Complaints per Throughput,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,53ea46bb-964e-4bee-bb63-93d3564486e8,Complaints per Throughput,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,3b650f96-961c-4ffe-8fa0-1664cb85e925,Complaints per Throughput,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,05fcd539-f1ad-43f7-a3aa-419e06c6d60d,Complaints per Throughput,May'26,0,0,0,0,0,0,0,0,0,0,0
-,79572fe8-6872-4539-8526-9d6f567b6d08,Complaints per Throughput,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,7cdb043e-ef62-4fb0-bf75-596ab420716f,Complaints per Throughput,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,1ee3ae2b-a2a2-4b9e-804b-deb56fe77bdc,Complaints per Throughput,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,1fe6cf2e-abbe-4142-bc46-2d5b140302e4,Complaints per Throughput,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,ef15999e-bad1-43c7-a0c2-43dfdec24b6d,Complaints per Throughput,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,02fe1895-0350-4a59-b28e-a3e50df04e02,Complaints per Throughput,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,4cc6bfee-dbea-4c4e-ae9b-99f39e6dda0d,Complaints per Throughput,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,95416197-f059-4107-b835-fed690ec1749,SF Penetration Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,b3232b2a-2e9f-4fc1-82fb-c11db392b1ba,SF Penetration Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,13178e2f-30f5-4a42-b0ae-b20c87989cf3,SF Penetration Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,a7fe008d-d8ea-4dac-a982-7dbd5eaf0192,SF Penetration Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,3102ad45-7ac3-4412-bd7b-65d988fdbd2c,SF Penetration Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
-,05380fff-8d27-418b-a986-2e62f51ce092,SF Penetration Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,b1c7bf80-b75d-4831-a466-f682c22c66c0,SF Penetration Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,1062ef5c-7e9c-42da-a446-8529d9c06974,SF Penetration Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,dd1bbf7b-153f-42d0-8962-cc3c2108445a,SF Penetration Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,040845e3-6cb0-4f20-9894-53ab035d02ec,SF Penetration Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,bb10da33-2278-4891-9807-a6582b761a21,SF Penetration Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,aa475708-7a50-4685-9a7e-f5351b10d228,SF Penetration Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,008f5bb9-dd78-40f1-b755-586d30d17fe4,BMW 360 Penetration,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,9a962ee2-a715-496f-a596-95963db22755,BMW 360 Penetration,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,a51c59b6-14f8-4a86-a34f-cd5cf223516e,BMW 360 Penetration,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,e674f083-8cc9-4b5a-8406-cd3acc453cc8,BMW 360 Penetration,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,742f78cc-31d1-45b2-96ff-9d633da3dd76,BMW 360 Penetration,May'26,0,0,0,0,0,0,0,0,0,0,0
-,9c76c8b0-10e1-4ae4-9883-efe619aebb0f,BMW 360 Penetration,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,2e3f7971-977b-4891-a201-f60885020bad,BMW 360 Penetration,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,e7ed562f-b25d-4bcd-92a4-435e04f8e4e2,BMW 360 Penetration,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,f545fef0-8303-4e77-8afe-2949c26072ca,BMW 360 Penetration,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,390cda8d-a1af-4250-90d6-fc89cae93803,BMW 360 Penetration,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,05666abb-1e00-4b45-9b90-fa84488f08cc,BMW 360 Penetration,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,124066c5-8267-45bb-a843-8580c56aaab7,BMW 360 Penetration,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,accc98c4-1f39-4738-9ac7-db64f0be5ee9,Extended Warranty Penetration,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,86b1ecb2-87b5-4538-9fbb-500466d51db3,Extended Warranty Penetration,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,55123889-0177-4c49-b207-41c063c0c638,Extended Warranty Penetration,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,c7ee38c9-dcea-4372-b2bf-b511f689eb5b,Extended Warranty Penetration,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,e081a44d-80f6-4669-a95c-fdbaebe0ae71,Extended Warranty Penetration,May'26,0,0,0,0,0,0,0,0,0,0,0
-,c82cf6c4-3d27-439e-9902-43e0a92cb86d,Extended Warranty Penetration,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,419053d2-d612-4380-92ff-b8630d954a5a,Extended Warranty Penetration,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,3feff778-6b45-4fc7-b315-601199f2260e,Extended Warranty Penetration,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,dd3181cd-4cfa-4cde-a69d-529f67dc26ee,Extended Warranty Penetration,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,cf480ad7-70b0-4a83-9d6a-0cad36bfce49,Extended Warranty Penetration,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,de2e46be-01e9-46ac-979f-2c96122cede8,Extended Warranty Penetration,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,d51abc1f-821c-4f1f-9ef9-27bc4558ec73,Extended Warranty Penetration,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,f8286874-4aed-44f9-8c85-c849763022c4,Insurance Penetration (New Car),Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,9ae59e32-63bc-42c9-81a2-2c6bfeafe482,Insurance Penetration (New Car),Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,6e1bdcc2-459a-4817-be49-6bc12e7bc45d,Insurance Penetration (New Car),Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,466037fa-5c33-4d6b-9fbc-810baff98a83,Insurance Penetration (New Car),Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,cf7e87ea-d718-4f16-8558-0549003a6e79,Insurance Penetration (New Car),May'26,0,0,0,0,0,0,0,0,0,0,0
-,caaad126-1422-4da1-b0f9-03de8fef4e7e,Insurance Penetration (New Car),Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,43d3a8cf-a59e-43f1-bb7e-3b00118e4926,Insurance Penetration (New Car),Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,ab52f8d1-cb65-4c08-ac54-fc583263d73a,Insurance Penetration (New Car),Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,a7baac45-1078-478c-b819-fa692dbad848,Insurance Penetration (New Car),Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,45ab1b0c-e2df-4648-bb1c-5a3e4d86c160,Insurance Penetration (New Car),Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,ea2cb95f-a739-45d2-a83b-788937e33d28,Insurance Penetration (New Car),Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,e19d97d5-18f7-459a-b1fe-56542f38e514,Insurance Penetration (New Car),Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,6a50ae8c-2007-43a0-a073-bbdc9b093ebe,Loyalty Target Achievement,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,428662f0-24b9-4468-84e2-e867b48faa68,Loyalty Target Achievement,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,caca803d-1135-4726-bd2f-a19c3fe241e6,Loyalty Target Achievement,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,cea59caf-7802-4048-97a3-c0ee68ab7ea5,Loyalty Target Achievement,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,80e45521-d1ad-43e5-849c-b9b596020aef,Loyalty Target Achievement,May'26,0,0,0,0,0,0,0,0,0,0,0
-,151080a9-6140-488a-9611-96193fd542c5,Loyalty Target Achievement,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,251f91ab-d60a-4cee-b56c-d1c39fc54cad,Loyalty Target Achievement,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,a01376a5-091b-4b3c-9a63-4e1506d6bd8e,Loyalty Target Achievement,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,7bba63ca-ec14-45ed-b04d-e2f4fe608115,Loyalty Target Achievement,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,8c1271a8-191f-46b7-b9ae-9aa1660823ca,Loyalty Target Achievement,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,48a717ba-d351-4e7a-bfb1-e6db2b194eb8,Loyalty Target Achievement,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,21e3dbdb-4a30-4019-b435-57c91e4e52d2,Loyalty Target Achievement,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,30bb88bf-9435-4aa8-b73f-f7e33ccfa637,Net Promoter Score – MINI Sales,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,e8bf23c0-cfdb-4557-8bf1-ae92d66cb46b,Net Promoter Score – MINI Sales,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,e53b2d15-7012-4eb5-8244-f37fd0aa4bb4,Net Promoter Score – MINI Sales,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,4df15229-31ff-4fff-9d72-f165364c2fb6,Net Promoter Score – MINI Sales,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,bd14f421-95b8-4fa1-a92b-c58f8dd3ad02,Net Promoter Score – MINI Sales,May'26,0,0,0,0,0,0,0,0,0,0,0
-,dac8be65-6b6a-4870-9890-7e6ffaed7177,Net Promoter Score – MINI Sales,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,a00fb2d5-9a33-4afb-b2a7-e834e2f5ac5b,Net Promoter Score – MINI Sales,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,6d9e61c4-73f9-4223-a11a-2b0207c3b794,Net Promoter Score – MINI Sales,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,24729257-0ab5-4887-974a-2f07c4c4142a,Net Promoter Score – MINI Sales,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,8d8fdad4-7fc2-4e4c-9daf-86faf510a07a,Net Promoter Score – MINI Sales,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,b0903711-c1b2-46bf-a1ca-3dd1ab7f30be,Net Promoter Score – MINI Sales,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,5e297cf2-1067-43a6-a73a-a465ec49cf6b,Net Promoter Score – MINI Sales,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,40d5eba5-5ea8-460f-ab41-1f1a443ce3d1,Net Promoter Score – MINI Service,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,3b602bdc-71a2-4097-a2d0-e1b4d41b492f,Net Promoter Score – MINI Service,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,02c74235-e364-4e2e-aa0f-72d3340f46f4,Net Promoter Score – MINI Service,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,367fb92b-43ff-4477-8d0e-47526a90600d,Net Promoter Score – MINI Service,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,52e24cbd-fa98-44ad-894e-911d4219c3fe,Net Promoter Score – MINI Service,May'26,0,0,0,0,0,0,0,0,0,0,0
-,3fd314bc-0f9f-49b4-90b6-45018504a0ea,Net Promoter Score – MINI Service,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,b520971b-ace7-49f9-a5f2-7b53398be547,Net Promoter Score – MINI Service,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,becbc080-46d4-4028-8cf9-dcf732f40b08,Net Promoter Score – MINI Service,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,18802685-85a3-4ce5-b008-2d4bfbd0002d,Net Promoter Score – MINI Service,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,6bec5288-e12d-4bdc-ae69-65b450de2138,Net Promoter Score – MINI Service,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,cac5c5aa-8b36-41ff-9223-25fca630257f,Net Promoter Score – MINI Service,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,ce6c3fc8-1856-4e0d-ad05-8f9cf62d39bb,Net Promoter Score – MINI Service,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,b2562f8f-aa30-425f-87f0-24b803f18322,Retail Target Achievement – MINI,Jan'26,36,35,102.857142857143,103,0.00142857142857153,0.0514285714285751,0,0,1,0,1
-,9ab7daa2-c3d3-41ed-a16f-c2185d71c5e8,Retail Target Achievement – MINI,Feb'26,34,35,97.1428571428571,105,0.0785714285714286,2.67142857142857,1,0,1,0.0909090909090909,1.09090909090909
-,d26795ed-ab02-497f-b31f-c322efe82dc0,Retail Target Achievement – MINI,Mar'26,20,35,57.1428571428571,101,0.438571428571429,8.77142857142857,15,0,1,1.36363636363636,2.36363636363636
-,142205f0-7e27-4aea-96ea-7d05676f5e50,Retail Target Achievement – MINI,Apr'26,30,35,85.7142857142857,45,0,0,5,-5,0,0.454545454545455,0.454545454545455
-,f9272f27-75f6-43cb-9ed2-a5fba71f0266,Retail Target Achievement – MINI,May'26,38,35,108.571428571429,112,0.0342857142857143,1.30285714285714,0,0,1,0,1
-,650b65a5-f360-4e04-b293-3c2178b51513,Retail Target Achievement – MINI,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,0130959b-d614-400d-b98e-ebf06518f7df,Retail Target Achievement – MINI,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,34774ad6-0101-415f-a848-90263214b3b6,Retail Target Achievement – MINI,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,d7188d38-743e-47ae-8e0b-7c68c63b7084,Retail Target Achievement – MINI,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,614b4887-40f1-4597-be5e-0af44cf25ce3,Retail Target Achievement – MINI,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,c48f9bc8-6683-4ff5-8dc0-46b984d2e3d9,Retail Target Achievement – MINI,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,c373134d-e0c5-4dc1-956c-107c32b8fded,Retail Target Achievement – MINI,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,41fe1cb6-08c3-4375-be07-fec2c6ce47f0,Retail Growth YoY – MINI,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,5d290f81-b4b9-4202-ab48-7125fcab8e1d,Retail Growth YoY – MINI,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,079d076b-5479-4a56-95b2-ca5665eb55e8,Retail Growth YoY – MINI,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,59819743-1fd7-4a63-9757-c05108585149,Retail Growth YoY – MINI,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,4b562d52-467e-4e51-9c40-8f3b97ae72b6,Retail Growth YoY – MINI,May'26,0,0,0,0,0,0,0,0,0,0,0
-,62053082-b85e-4642-aa6b-eb292b28b078,Retail Growth YoY – MINI,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,3fe5594c-b14e-4bbc-b310-22064cb9db20,Retail Growth YoY – MINI,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,0bc8877e-7786-45a0-a2cd-acebcdbab900,Retail Growth YoY – MINI,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,1e004663-0f21-485a-afbd-d152cac6aae0,Retail Growth YoY – MINI,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,94ce829b-1225-481e-bed5-9c3410845f70,Retail Growth YoY – MINI,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,0e85326f-873f-4280-a1bd-2607a7f0b099,Retail Growth YoY – MINI,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,eadf048e-82ee-478d-8d69-726397cb3ace,Retail Growth YoY – MINI,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,82e1e72d-e530-4cf6-96b7-6a9545f6e8e3,Enquiry Target Achievement,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,b6a30413-b93a-4407-accc-1ec62f7c8ab2,Enquiry Target Achievement,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,e7edb757-ce42-45e9-859e-0755a07599de,Enquiry Target Achievement,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,74c81520-ac96-472b-b566-02d072f061a1,Enquiry Target Achievement,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,e549cf68-9c0a-4793-8178-59d9efa1b2e1,Enquiry Target Achievement,May'26,0,0,0,0,0,0,0,0,0,0,0
-,31eab221-6d6f-4eac-916d-6a324fe3c497,Enquiry Target Achievement,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,856bc5b2-08c1-45e9-8397-5aaf36c5a8a6,Enquiry Target Achievement,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,2d76455d-9d63-44b0-ae91-99e40e9e4df7,Enquiry Target Achievement,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,10e6ddd4-e798-4929-9bf7-312eb40edd4d,Enquiry Target Achievement,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,416c7ee9-8b1f-45a5-9119-25e7a11f8dfb,Enquiry Target Achievement,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,7913b39e-9cdf-4eb7-ac5f-bc9276b63762,Enquiry Target Achievement,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,57575326-facb-491c-a061-20dbd0c9e4cd,Enquiry Target Achievement,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,1745e2eb-35af-450a-8529-1adde8c00ad2,YoY Enquiry Growth,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,5cea77d9-822e-4448-87a9-20508aa834a4,YoY Enquiry Growth,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,07ddd191-897e-4005-b467-039e8c0e396d,YoY Enquiry Growth,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,06dee4ab-44ff-48ad-a76e-266e5652014a,YoY Enquiry Growth,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,b49253b3-d3d2-4b20-8cea-81c572bd47c4,YoY Enquiry Growth,May'26,0,0,0,0,0,0,0,0,0,0,0
-,f790d9e1-a140-4df4-9b30-ccb55125f15f,YoY Enquiry Growth,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,5ef6d735-f27d-44a9-b27f-87dfac8ea4d2,YoY Enquiry Growth,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,23042ff5-6160-47c4-90c5-9076ae0d687d,YoY Enquiry Growth,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,4b3bfe3c-c831-4034-bcdd-a5bf04afa57e,YoY Enquiry Growth,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,8c96b6f7-b826-4c80-8943-685d89f2e8dc,YoY Enquiry Growth,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,590432f6-ad7f-4094-9079-1650e9a658e9,YoY Enquiry Growth,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,46c07994-ba8c-4c28-9019-ba85409db261,YoY Enquiry Growth,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,711c5465-bc44-4007-8e4f-b255a6159368,Test Drive Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,eca737c0-4be6-4107-a168-39eb8c8b3f85,Test Drive Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,edd00f85-59d2-47a4-9844-75dbcff45405,Test Drive Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,9b0f6f7f-e163-4dcd-90fc-c77a091f815e,Test Drive Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,e45c637a-7d63-43c3-a869-ba4b90681648,Test Drive Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
-,9b350b29-baa3-4caf-a7a0-fc69d5973f58,Test Drive Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,dc11d238-87ef-4a19-ab37-9dfbc2e72f32,Test Drive Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,eb9a06f1-5aee-40fa-8f0c-bf63f53deacd,Test Drive Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,d529249e-b12d-476c-9c4e-c36e1bcb7bec,Test Drive Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,2af1cd5d-667a-4603-8603-236b34df9bf1,Test Drive Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,8f67c423-b760-4aa7-a3a9-9f892a8b5fe5,Test Drive Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,9d3b82f6-39dc-4718-a531-bb73249748ab,Test Drive Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,9877eebf-c08f-44e7-af79-031b31123578,Booking Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,45879132-303a-4fe9-9c6c-8941781d2177,Booking Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,5a7c80bc-317d-42ea-ba06-020a0f3dcfc8,Booking Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,91f8c46e-9fcd-499a-8799-b6ff047e6f3f,Booking Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,2aa9ad46-a23d-4c76-a547-00369065739f,Booking Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
-,6d26e4d8-ba5e-4f22-b2e1-f61851ed41f5,Booking Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,7b51b11c-5ae4-488b-b7a1-d391b22675ab,Booking Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,c33dbd9f-8ee5-4e65-a1e4-8e14b01d1c4e,Booking Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,a40fde50-69a9-4f48-8a64-ac0434785840,Booking Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,a5487fbf-47e2-4bf5-ad07-cb2f3fa44143,Booking Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,aff0452f-49cd-4881-b604-de1c2051039a,Booking Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,dbabac7d-d8bb-44cd-9788-a1f55170ab14,Booking Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,4a280890-84ac-47e4-a1ea-4e37d739d46a,Walk-In Conversion,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,30d93bf1-2c24-4f40-a0d4-f65b2c60d243,Walk-In Conversion,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,cfb16e92-28d8-4614-9940-9dff9d3968f9,Walk-In Conversion,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,02e3f83b-7670-4621-a9b6-967f0608f153,Walk-In Conversion,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,acc5786c-4ea0-4eef-a7b7-980ad06ccbf0,Walk-In Conversion,May'26,0,0,0,0,0,0,0,0,0,0,0
-,1ea57a65-c5b8-4221-aaf9-a8b7012dd4ae,Walk-In Conversion,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,5504a36b-8886-4dc3-a9c2-abf122f36280,Walk-In Conversion,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,d1149af4-8c5c-4e38-8789-78fdfc0e54b2,Walk-In Conversion,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,61981399-9e19-4df9-806c-72e16fa7dc63,Walk-In Conversion,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,cb040bef-f092-4af7-b2e5-b2de9ab88ca4,Walk-In Conversion,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,f82d62ef-5289-48cf-8b33-754c96ba336c,Walk-In Conversion,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,c211577b-ffba-4fc8-94df-a2aaf32b692f,Walk-In Conversion,Dec'26,0,0,0,0,0,0,0,0,0,0,0
-,c12afd58-bc6a-4475-9cc4-156be9ae19f0,BEC Adoption Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
-,03635c2c-47a7-4a16-baa2-e18ba62251da,BEC Adoption Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
-,df1b5308-6d85-41c4-a3d9-19fcf1bd6d56,BEC Adoption Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
-,ffd1487d-99c3-432f-8efc-ef0c50a72cc2,BEC Adoption Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
-,18749a1a-6424-4630-b6cf-fd70e24c5ab6,BEC Adoption Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
-,bf058371-76ee-4593-8a67-8383b1312626,BEC Adoption Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
-,fe3fc74b-2d40-45c1-b590-8d87511ecf71,BEC Adoption Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
-,99e13e23-42a9-4108-bc72-fd2f91d5d066,BEC Adoption Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
-,02a541c2-69b0-4b20-9f22-5a5238fc6ca6,BEC Adoption Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
-,0fe0e64f-2856-4ac1-b5d0-795ed99d1210,BEC Adoption Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
-,ee0cfc0c-fa58-4487-9c97-95b54c9f4a60,BEC Adoption Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
-,75a7c7a7-e73e-4c82-8223-bc3d930807f1,BEC Adoption Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,bf5c89c4-9280-47b7-9fbd-b13f729bb685,Retail Target Achievement – BMW,Jan'26,160,150,106.666666666667,100,0,0,0,10,0,0,0
+,405a6cbc-66bd-43f9-92c4-6151407aba14,Retail Target Achievement – BMW,Feb'26,133,150,88.6666666666667,100,0.113333333333333,15.0733333333333,17,0,1.37030303030303,1.54545454545455,2.91575757575758
+,5fa95469-2b31-4106-9eb3-5685a645cb70,Retail Target Achievement – BMW,Mar'26,140,150,93.3333333333333,100,0.0666666666666667,9.33333333333334,10,0,1,0.909090909090909,1.90909090909091
+,5893cc19-e134-4205-8587-d1431cf8a227,Retail Target Achievement – BMW,Apr'26,160,150,106.666666666667,100,0,0,0,10,0,0,0
+,7789db53-c949-4c62-a2dc-00b62821aaa6,Retail Target Achievement – BMW,May'26,177,150,118,100,0,0,0,27,0,0,0
+,a56c7a4c-ce89-43b3-a8d0-3f9bb425b826,Retail Target Achievement – BMW,Jun'26,182,150,121.333333333333,100,0,0,0,32,0,0,0
+,b0cb88aa-ffff-4cca-b210-97a6ba548272,Retail Target Achievement – BMW,Jul'26,187,150,124.666666666667,100,0,0,0,37,0,0,0
+,8de9e46d-aa11-4a86-83c0-5e8a35c94486,Retail Target Achievement – BMW,Aug'26,300,170,176.470588235294,100,0,0,0,130,0,0,0
+,03d44b40-5ec6-4069-97dd-0064ba1478b5,Retail Target Achievement – BMW,Sept'26,320,180,177.777777777778,100,0,0,0,140,0,0,0
+,cc6d0b0b-d04e-42a8-9e22-9b207eaf6c5e,Retail Target Achievement – BMW,Oct'26,340,210,161.904761904762,100,0,0,0,130,0,0,0
+,b8abe12c-32e1-4132-9db1-cd7a04521008,Retail Target Achievement – BMW,Nov'26,360,181,198.895027624309,100,0,0,0,179,0,0,0
+,45217246-f0c7-4646-8b42-b42bdaee1bfb,Retail Target Achievement – BMW,Dec'26,380,323,117.647058823529,100,0,0,0,57,0,0,0
+,33ca3ebc-c61f-4f6c-863e-e21e5f5729c0,MB Index,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,e68787b4-e0fd-4343-bd55-91b82ba45b68,MB Index,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,7e016f65-f457-43b3-9e6d-7f2fcb56268f,MB Index,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,e59cd2c3-a54d-4267-95de-d5b569303152,MB Index,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,875b2ecd-fcfa-4e19-a09d-db156f5ed0b0,MB Index,May'26,0,0,0,0,0,0,0,0,0,0,0
+,595b16cd-3c51-48df-ac52-472d07e41123,MB Index,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,ff90ff6c-5e13-4446-8596-895f981ec3ae,MB Index,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,2f4ba8ae-c108-44bd-a8e3-934d32572b6d,MB Index,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,344b8426-8b26-462e-9644-32d49e41e889,MB Index,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,8026d99f-1f72-4c09-8a05-efa4bcc66a90,MB Index,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,7fad20e8-073d-4520-a2bf-86f7f18dca93,MB Index,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,23553edf-2263-41a8-9c7d-ef20d685e265,MB Index,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,b171cc85-ac74-47ed-a033-918d2106d0ea,MB Index (Non UKL),Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,88167e9e-c472-438a-a7a6-55838900bb09,MB Index (Non UKL),Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,59a97d42-895f-4949-b5c3-7ac0c12866ec,MB Index (Non UKL),Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,d05eca4a-a5ff-477e-a29b-fb60c97cf1a9,MB Index (Non UKL),Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,8fd9abdc-c8c0-4517-990a-c61db67862c8,MB Index (Non UKL),May'26,0,0,0,0,0,0,0,0,0,0,0
+,8feb6165-4d5a-4482-aa42-66e1e1238eb2,MB Index (Non UKL),Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,d2903f64-adfa-4026-8574-92e42de3dd3a,MB Index (Non UKL),Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,1960bd69-8fe5-4dc0-958f-bf3ea3b4a037,MB Index (Non UKL),Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,9534ece4-3a85-4365-9b4c-4d5a020626c7,MB Index (Non UKL),Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,59c218b2-dd32-4a1a-87e8-13a7e0b2bb8f,MB Index (Non UKL),Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,209a0d93-fa72-4fc2-97c1-b72567f6c7d5,MB Index (Non UKL),Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,229a80bf-7e46-4b85-a5e9-96a63a745ac8,MB Index (Non UKL),Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,bd34866d-1024-4f34-84dc-55c77d82dfd6,Corporate Sales Penetration,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,1bbad7c8-01c2-4c34-ac4a-c5cc74f1fa9f,Corporate Sales Penetration,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,da43b25e-25be-49b6-89a4-bf27525eac69,Corporate Sales Penetration,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,38311ef0-097d-4f32-b862-e74ad5ea3f1b,Corporate Sales Penetration,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,5f0ef761-6f6e-4a86-accf-d5f9bb3ccaa7,Corporate Sales Penetration,May'26,0,0,0,0,0,0,0,0,0,0,0
+,5ba59b13-7159-4844-9c40-5b6fc00fdd96,Corporate Sales Penetration,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,ac820d33-6d08-4030-b7d0-a0f02a1f7b92,Corporate Sales Penetration,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,71e27206-0b6f-4312-b7a0-c909edfe2fd3,Corporate Sales Penetration,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,78d1b686-7d9d-410c-8069-67ffdcd32872,Corporate Sales Penetration,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,d0b2461a-884b-4dc3-91cf-fb9db31aefda,Corporate Sales Penetration,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,884df79d-7934-41c5-8126-ab9d544c6859,Corporate Sales Penetration,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,59ac2561-ae75-485c-8098-7a07487b0e38,Corporate Sales Penetration,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,15941c3f-e1aa-4030-baf2-e04864ac48cc,BMW to BMW Trade-In,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,67b6df41-978b-4bd4-9448-a463501c2eff,BMW to BMW Trade-In,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,629ff21a-e526-4d9a-81c3-5945cda92871,BMW to BMW Trade-In,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,1380be00-6055-4bd2-9fa7-1ab1ce89b860,BMW to BMW Trade-In,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,ea52a0e5-de29-4018-b6d4-5beb4b4b9d72,BMW to BMW Trade-In,May'26,0,0,0,0,0,0,0,0,0,0,0
+,7674aff6-2a8b-484f-a323-a401182ec022,BMW to BMW Trade-In,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,340c50b1-bb61-49d4-9646-859fce883373,BMW to BMW Trade-In,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,b32c6c43-f690-4a6d-9d2f-2e1662be0f5d,BMW to BMW Trade-In,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,0aa19ba9-36cc-4b49-adea-42b24bf17bc9,BMW to BMW Trade-In,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,01c4c4b9-dfdf-47d3-8f2b-44931b8bae0a,BMW to BMW Trade-In,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,3e8d9193-e277-499b-97ba-b9c341692bd6,BMW to BMW Trade-In,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,84f09816-ad5e-48b2-a261-91a1bb82d962,BMW to BMW Trade-In,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,299dde48-ac1f-4e82-8fa6-d0d7c84b2d1b,BPS Retail to New Car Ratio,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,21f0851a-9bf8-44bb-b05a-4831811205a8,BPS Retail to New Car Ratio,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,b3bf45a1-2988-42ef-b3dd-d4a7a4007530,BPS Retail to New Car Ratio,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,31f9ce9b-28f6-4a6c-a204-2fda607f80cf,BPS Retail to New Car Ratio,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,e9ba0428-dabc-45e6-bf8c-1f2270ac9ea3,BPS Retail to New Car Ratio,May'26,0,0,0,0,0,0,0,0,0,0,0
+,6bb889d5-9d49-4c05-adaa-79cfcb4d213a,BPS Retail to New Car Ratio,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,72e903b5-9fe2-45fd-ab46-fabdf8c0ebf3,BPS Retail to New Car Ratio,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,e939691f-d2eb-46e6-89e9-d8ec95cf4729,BPS Retail to New Car Ratio,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,dfa9a73c-3058-49e8-af2b-fdbe9a62df07,BPS Retail to New Car Ratio,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,da8bd3d6-f915-40b4-97b7-26558be10da8,BPS Retail to New Car Ratio,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,62680cbf-e4ef-43c5-bfb2-e993d013c035,BPS Retail to New Car Ratio,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,a037c63c-9d9d-4bf5-9ab7-4504cb717fff,BPS Retail to New Car Ratio,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,8e3c9f30-b578-4e78-adb4-36357c6483bb,Customer Pay,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,b7753222-9e8f-464f-ba15-30a465e758c1,Customer Pay,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,162c2fd4-162e-4b7c-8902-b0d52cea9d86,Customer Pay,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,d4d1491b-427f-4d83-9f89-e6bad2b14964,Customer Pay,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,0f0fddfb-a5b2-4495-b71f-4bce3cedba13,Customer Pay,May'26,0,0,0,0,0,0,0,0,0,0,0
+,46abae28-7cd8-4a5f-81a5-e306d89abad8,Customer Pay,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,a2f57d67-50cd-43b5-83ee-4f4cd1380bc7,Customer Pay,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,05a40f56-f037-4f07-a036-a0a364663b09,Customer Pay,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,48df4da6-3730-497c-9865-77077c5b6c6f,Customer Pay,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,1e3213e9-a86a-4025-905b-befa21d9ce9d,Customer Pay,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,09002be9-3c0e-4a43-ba11-ab05b8cbc512,Customer Pay,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,ee180a56-6166-40c5-a467-683dfe4ac128,Customer Pay,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,f7802aab-c377-4ea0-867e-d1f1bd52f465,"Parts (PC 5,8,9) Value per Throughput",Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,9d87f3eb-021f-48fd-b855-48c94016f0ac,"Parts (PC 5,8,9) Value per Throughput",Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,68273b32-87ec-44a6-a835-7d0fe55bbc2e,"Parts (PC 5,8,9) Value per Throughput",Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,9a1134ee-f331-444d-8661-ee3745939c28,"Parts (PC 5,8,9) Value per Throughput",Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,8cda76b7-ea3f-4d7a-8969-689b42cf347e,"Parts (PC 5,8,9) Value per Throughput",May'26,0,0,0,0,0,0,0,0,0,0,0
+,64dac2d6-339d-449c-a0ae-9c41728f2486,"Parts (PC 5,8,9) Value per Throughput",Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,66df243e-75b2-498c-9479-90f78eefd4b1,"Parts (PC 5,8,9) Value per Throughput",Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,4f38dc78-d46f-4c68-906b-eb8d3e7be785,"Parts (PC 5,8,9) Value per Throughput",Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,d1a045d7-184b-41c6-8d68-f548bc552e8e,"Parts (PC 5,8,9) Value per Throughput",Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,6577a49a-34b9-46ed-aba3-9488ed57c28f,"Parts (PC 5,8,9) Value per Throughput",Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,011e0cc7-e91b-4a20-baaf-b82457e3eef3,"Parts (PC 5,8,9) Value per Throughput",Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,59562cce-caad-4190-a280-a53e49cf5511,"Parts (PC 5,8,9) Value per Throughput",Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,3b2c01b1-01b7-4dc1-b05a-3e3907710145,Accessories (PC 3&7) Value per New Car,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,88af5f9b-8e95-4aaf-83e4-e93f3ae89e16,Accessories (PC 3&7) Value per New Car,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,42d302d5-9c3c-4ac8-b8c6-adbf9587cdab,Accessories (PC 3&7) Value per New Car,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,8bf0f6b0-a9e1-4704-b83a-f32578c838a7,Accessories (PC 3&7) Value per New Car,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,82e72f11-8f3f-4e9c-bd95-a65e039a5295,Accessories (PC 3&7) Value per New Car,May'26,0,0,0,0,0,0,0,0,0,0,0
+,75c921b9-1c31-4d81-8f18-8584a1a4cfb4,Accessories (PC 3&7) Value per New Car,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,7ca2f09d-66ff-44d2-99dc-c1fb5cbb66d0,Accessories (PC 3&7) Value per New Car,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,05f5715f-42f1-41af-a3b5-62fb3a619b75,Accessories (PC 3&7) Value per New Car,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,1e110502-0b27-496c-a489-f762ed747a09,Accessories (PC 3&7) Value per New Car,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,74c02652-2330-4925-abdf-6d4e1df04dca,Accessories (PC 3&7) Value per New Car,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,6c4a3351-5ca9-47fe-bb44-bcf9c35caeb8,Accessories (PC 3&7) Value per New Car,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,e0bcd893-fd09-4e56-b742-9b6979e8db61,Accessories (PC 3&7) Value per New Car,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,80a68608-5df1-47cf-8b5a-41389313c6e1,PSV Watch Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,a73cc082-a966-4cec-bc39-462545f83389,PSV Watch Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,54b879be-1882-40c6-8f5f-465a41c900cf,PSV Watch Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,db9006e3-b6d6-4ef8-822f-1c91b3c5de8b,PSV Watch Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,f7ebc992-2ee2-4e77-9687-60f48c7f2822,PSV Watch Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
+,72c546db-519d-470b-a57b-ff466c33a064,PSV Watch Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,45b5a73b-c34f-4653-b93e-5ec4bb58db64,PSV Watch Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,2b8a8c80-33fd-46d0-8c56-1fe509f1a3ed,PSV Watch Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,dfd4291f-8c58-4f8a-b91f-61d0d17d39cc,PSV Watch Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,29756af0-d528-4b89-b95e-d910f3607a6d,PSV Watch Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,6f6968e5-b1e0-4fdc-9844-7fba5e36a66d,PSV Watch Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,e28704d6-a8f3-40dd-b39d-aea2d7461adf,PSV Watch Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,01318853-d408-491f-86ff-2c887b602423,Net Promoter Score – BMW Sales,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,90d1d846-8906-495e-9764-6cf82ad7605d,Net Promoter Score – BMW Sales,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,ff811bab-cb20-4aa1-813c-e7d6a54b3a43,Net Promoter Score – BMW Sales,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,ef4f965d-8f63-4932-92cf-f8b1ae5097d6,Net Promoter Score – BMW Sales,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,2b5413c4-1ca7-436a-8117-ab416d939cc2,Net Promoter Score – BMW Sales,May'26,0,0,0,0,0,0,0,0,0,0,0
+,848c9a7a-983c-49a2-a3ca-0f4609dddd40,Net Promoter Score – BMW Sales,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,a839844b-f8b2-4325-a7a1-75db51767f42,Net Promoter Score – BMW Sales,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,27abe431-13c4-4470-a808-8f945a4a9293,Net Promoter Score – BMW Sales,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,d41f1369-f3e8-4496-b270-62ce31953939,Net Promoter Score – BMW Sales,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,8eb34046-2c64-440e-a938-f492039d2d32,Net Promoter Score – BMW Sales,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,a8374484-922b-48ff-b9b6-d310e1621dca,Net Promoter Score – BMW Sales,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,18810a1f-594e-41ab-8bb4-6d15833be43a,Net Promoter Score – BMW Sales,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,b85dd927-2e24-45af-b911-2bdf8a64974b,Net Promoter Score – BMW Service,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,d8b970d6-bdfb-4ccb-8df6-ec6dedf0c06d,Net Promoter Score – BMW Service,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,19dca025-97f8-4fd7-9606-c432d1155363,Net Promoter Score – BMW Service,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,793f78b5-9ace-43b6-b709-5356f4ff2ce2,Net Promoter Score – BMW Service,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,90d40a04-9f10-4f5e-843d-c127aea6a6f9,Net Promoter Score – BMW Service,May'26,0,0,0,0,0,0,0,0,0,0,0
+,a2b9115c-cac7-4ae4-a6ce-237a88fcfe36,Net Promoter Score – BMW Service,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,cfa6287d-d059-4b64-9d02-0078926b9a73,Net Promoter Score – BMW Service,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,275fd27f-f607-4729-9c4b-4019f2b4aa44,Net Promoter Score – BMW Service,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,c3085567-47df-4c8c-8356-9864457cdc46,Net Promoter Score – BMW Service,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,10413514-4333-43a3-a76b-a8a0cfc6bba9,Net Promoter Score – BMW Service,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,6c7d0fe1-ab3f-4e74-8e7e-c31ee877b382,Net Promoter Score – BMW Service,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,699fba34-1ed2-4d3c-bf18-bf6f9dab250f,Net Promoter Score – BMW Service,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,cfdcd7da-89f6-4085-8417-78415661fad3,Customer Retention,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,fbdce297-1fce-4694-b0b1-c3d8bbe4291f,Customer Retention,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,54391099-ab71-4079-b411-c80976096101,Customer Retention,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,80c5c8ce-e0b1-4cf9-9f16-fe9f7cb194fe,Customer Retention,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,8f734d75-fcfe-4070-a915-ab3c767918f4,Customer Retention,May'26,0,0,0,0,0,0,0,0,0,0,0
+,6980e2d9-a3ea-42fd-a2e4-303fc4d0c05b,Customer Retention,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,da111927-d2a3-4304-a487-9b57756a9969,Customer Retention,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,ab9ec274-fc61-4068-96ad-263b7db928b1,Customer Retention,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,16049920-3af1-4d9e-93fc-88a78d4c7333,Customer Retention,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,6a0cf4ed-9a52-4727-864c-6ee377c85d72,Customer Retention,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,f0b3545a-25ca-411d-9541-aa1f8c021faf,Customer Retention,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,1a522848-2747-4e3c-a671-31bb1ecc3afb,Customer Retention,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,98c3b7c3-d6d2-459f-bc2f-6e5f60bf6a22,Complaints per Throughput,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,07ca6c6b-284f-4e93-ac2f-7ac389b53b08,Complaints per Throughput,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,068fe18e-d82c-42ee-aa2f-8ca4db60b0c1,Complaints per Throughput,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,35edf83f-92fc-4e13-b544-b3c7c49e6276,Complaints per Throughput,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,0b496784-781e-4fae-a365-d076116e7b05,Complaints per Throughput,May'26,0,0,0,0,0,0,0,0,0,0,0
+,ca8389c5-6efe-4e8d-9a1b-2f6cb46b653d,Complaints per Throughput,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,8459a9ef-1b11-414c-b59d-dfcbfa93e2c4,Complaints per Throughput,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,cae0a42d-e09c-4e82-b08d-28c35c30f2ed,Complaints per Throughput,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,8fe4522e-062c-492d-b56b-8dadb2c506ec,Complaints per Throughput,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,91749aab-104a-4ecf-9502-90be2ac3172d,Complaints per Throughput,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,81a2592d-7db0-453f-b0f6-bcc8767a2429,Complaints per Throughput,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,3bd08361-91e6-4238-b1b5-13e3f4e286c4,Complaints per Throughput,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,9524a3be-7fe1-4a10-879b-9600d8e260dc,SF Penetration Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,78318106-a964-4a01-89d5-b6bde1ffaecd,SF Penetration Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,a67dcf65-ec16-4061-8466-b0af52a3713b,SF Penetration Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,ab9998ee-5d2b-47f3-9b85-665b7b4e357e,SF Penetration Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,1d80a7cb-c046-4881-9209-34501370017d,SF Penetration Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
+,02316b03-c3db-4738-9bd0-3219fa85a159,SF Penetration Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,7163f186-58c6-4abb-872f-f9f28866e022,SF Penetration Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,5a822f47-2704-49ab-be4e-20c8d40b6e2f,SF Penetration Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,2121fbbb-d912-452e-81bb-fb0238525c2f,SF Penetration Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,08e1efb1-0cf7-4e18-8e11-caf7f924ec53,SF Penetration Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,1b755849-971d-449d-b5e2-995d31600e33,SF Penetration Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,45c7aeed-2c7c-44bf-ae04-e99d37d11abb,SF Penetration Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,90583231-7362-436c-8ee7-fb09b63b1758,BMW 360 Penetration,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,3a9ab85d-d680-41e8-9c1f-2146726f6e3e,BMW 360 Penetration,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,a7335503-7887-4b05-8bfc-33e25c8d7898,BMW 360 Penetration,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,abdacdae-bdbc-47c7-a0bd-382a32afb4a0,BMW 360 Penetration,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,1d188fd0-9f72-4612-8c50-99f18bdc340f,BMW 360 Penetration,May'26,0,0,0,0,0,0,0,0,0,0,0
+,7273b452-3826-4ad5-9420-04bde32dfeb3,BMW 360 Penetration,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,1cd9da57-4a75-4560-a44f-f3aa67cf260b,BMW 360 Penetration,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,32de8306-2b84-410f-ace8-05ee0cbd48a4,BMW 360 Penetration,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,d8264382-c1a7-439d-8116-be49920db654,BMW 360 Penetration,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,edb700db-e235-4991-9efc-9ea09af727a4,BMW 360 Penetration,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,0d6938f5-d8ac-4108-8081-09e3daa390e0,BMW 360 Penetration,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,d4728d0a-a66e-4562-8a1e-a55c8dba5df4,BMW 360 Penetration,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,888f64ab-c193-44a1-b65b-01fbd5ad4913,Extended Warranty Penetration,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,9ced26b5-1301-4b74-9a64-ca6449a7e5de,Extended Warranty Penetration,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,014db00a-ee51-4a99-9616-cecf7e1385f6,Extended Warranty Penetration,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,bfaa9b67-bde2-4d10-a495-a2e457747a58,Extended Warranty Penetration,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,52b59511-59cd-44c9-869f-e57de6bd3774,Extended Warranty Penetration,May'26,0,0,0,0,0,0,0,0,0,0,0
+,fec25cb4-5a4b-4fab-b552-d233d54ec244,Extended Warranty Penetration,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,fbf5169c-0f45-4067-b08c-4e385c647b61,Extended Warranty Penetration,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,216f3e51-38a4-4cd9-aaac-68318bac7a48,Extended Warranty Penetration,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,2ce8ba94-f122-4cd5-9ddb-38614f3e6c4e,Extended Warranty Penetration,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,4e98a105-6cba-4029-8980-7686fda9a2d9,Extended Warranty Penetration,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,79eb8ffb-2f4a-42b4-b3d1-79c422de2368,Extended Warranty Penetration,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,c6faea83-ad2e-4041-b4f3-2e0ef15d4149,Extended Warranty Penetration,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,ad0f8bcc-9146-4eef-968d-7f6f75a19923,Insurance Penetration (New Car),Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,eed3b4b9-2ac9-40d0-8df1-39887ed8fd27,Insurance Penetration (New Car),Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,777fa16b-f8ba-4f4f-ad8d-0d42284b27bc,Insurance Penetration (New Car),Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,c9353949-5ccb-43a8-8815-fd4217018f0f,Insurance Penetration (New Car),Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,7e8c3a40-9249-42bd-a874-8d89ddaf8887,Insurance Penetration (New Car),May'26,0,0,0,0,0,0,0,0,0,0,0
+,12f5194d-94f8-45fe-bdfe-6df696eee48d,Insurance Penetration (New Car),Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,2c593017-a96f-4d3c-9267-febf90b51769,Insurance Penetration (New Car),Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,5d751eaf-a8b2-400a-8c37-1edf168d89a9,Insurance Penetration (New Car),Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,f3fb4062-6f8c-4113-b6fc-97edb9457222,Insurance Penetration (New Car),Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,bc49c064-c3be-4e5e-a401-cc9359a9682f,Insurance Penetration (New Car),Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,36ee2c19-dda5-43f5-bcc2-453a0f0147d4,Insurance Penetration (New Car),Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,b4d000e6-13ed-437f-8ac4-e78294b8fe06,Insurance Penetration (New Car),Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,47e417d6-be12-4142-8d77-61c25dc4becb,Loyalty Target Achievement,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,4219ce1b-8fd6-4f0b-a2dc-6b278df9bed5,Loyalty Target Achievement,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,003a5ac0-a205-49b1-a98c-56b449d4de4c,Loyalty Target Achievement,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,b1f5c000-8ddc-4ab6-8518-f5bcbdc7cdc7,Loyalty Target Achievement,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,a7e7275b-4390-447c-aec1-7d0719adea0b,Loyalty Target Achievement,May'26,0,0,0,0,0,0,0,0,0,0,0
+,5a3f0d3e-72ee-4f4d-829e-72e2bd0fc856,Loyalty Target Achievement,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,82fbea68-a1dd-4763-a8a6-6d7b88cafab1,Loyalty Target Achievement,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,964f0cda-ae9a-41d2-b94f-015fa5d06ae8,Loyalty Target Achievement,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,17acf38f-6c2b-408a-a403-510b24ff52b3,Loyalty Target Achievement,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,34a1e7ce-fcc1-4533-bcf5-f4c4b26ea221,Loyalty Target Achievement,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,1f1e3be8-3875-46a0-b6d8-ddc15f468f5f,Loyalty Target Achievement,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,0dfce3fc-6089-45e7-8643-b47a5cc5daff,Loyalty Target Achievement,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,c55a3b33-e27a-45e4-bbc2-c023b88ae9d0,Net Promoter Score – MINI Sales,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,0ab93565-16b8-4459-8b2e-58258da520d9,Net Promoter Score – MINI Sales,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,7db39e51-a1e0-483f-aaca-f1c40edfb50a,Net Promoter Score – MINI Sales,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,4f37d7c7-5f1b-4867-8908-1385d5b66ac0,Net Promoter Score – MINI Sales,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,759253fd-876d-4c3b-8602-57c289cd94cb,Net Promoter Score – MINI Sales,May'26,0,0,0,0,0,0,0,0,0,0,0
+,48986e8c-2e62-415b-a8e7-fc3bc69a5de0,Net Promoter Score – MINI Sales,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,8599ecf7-4c9b-48f7-85fe-2d5710b90c05,Net Promoter Score – MINI Sales,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,6c5a220c-6465-4b6d-89f0-71d5edfcd83e,Net Promoter Score – MINI Sales,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,c344172f-27a2-4ffb-b95c-4dc63f574676,Net Promoter Score – MINI Sales,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,93da4dcc-78aa-4d46-aeea-8fccc0be0140,Net Promoter Score – MINI Sales,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,dd72e082-3b2c-4434-a80f-ae731b25b94f,Net Promoter Score – MINI Sales,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,b3c44802-bfce-45df-ae04-6b67ae19f028,Net Promoter Score – MINI Sales,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,36c6ad64-36fc-4cf8-a559-753d0fe8a4d7,Net Promoter Score – MINI Service,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,ae166b12-1390-4aa1-9d15-ec4f5cb3e679,Net Promoter Score – MINI Service,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,a8ec0f8a-b2be-4897-bdb0-5033755740f3,Net Promoter Score – MINI Service,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,c03d65f4-3753-4600-891a-0d28fa4028c8,Net Promoter Score – MINI Service,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,d68f9471-664a-4a6f-bea5-de682f112587,Net Promoter Score – MINI Service,May'26,0,0,0,0,0,0,0,0,0,0,0
+,0e20391e-9143-442d-ac9b-9bbdb17b5a95,Net Promoter Score – MINI Service,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,dccff5f0-20e2-4177-bd1f-cbf8f3f7673b,Net Promoter Score – MINI Service,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,1f05efee-77e3-4530-af49-848bff6c43d5,Net Promoter Score – MINI Service,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,3eef1afb-affd-4849-963e-48454c44e550,Net Promoter Score – MINI Service,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,20b5526f-be7c-4942-b342-7d5fd586b476,Net Promoter Score – MINI Service,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,7efd218d-06a2-446a-b4f5-4139b2a6fb97,Net Promoter Score – MINI Service,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,600190fd-a997-423d-b95e-8c3660a3600d,Net Promoter Score – MINI Service,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,3de73d4b-ed0c-45a2-a783-abd4abc45df9,Retail Target Achievement – MINI,Jan'26,36,35,102.857142857143,103,0.00142857142857153,0.0514285714285751,0,0,1,0,1
+,325d74d5-0bcb-4609-8838-5e761f370692,Retail Target Achievement – MINI,Feb'26,34,35,97.1428571428571,105,0.0785714285714286,2.67142857142857,1,0,1,0.0909090909090909,1.09090909090909
+,6dd083c5-2c13-4d47-b7cd-13f5be8d2ea2,Retail Target Achievement – MINI,Mar'26,20,35,57.1428571428571,101,0.438571428571429,8.77142857142857,15,0,1,1.36363636363636,2.36363636363636
+,52f3c46a-15f6-430e-b95f-de2ff770ea10,Retail Target Achievement – MINI,Apr'26,30,35,85.7142857142857,45,0,0,5,-5,0,0.454545454545455,0.454545454545455
+,548ac329-9d2e-43cd-9ea4-4288309530f7,Retail Target Achievement – MINI,May'26,38,35,108.571428571429,112,0.0342857142857143,1.30285714285714,0,0,1,0,1
+,44094029-287b-4030-bb61-82f30ba72992,Retail Target Achievement – MINI,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,3563f16a-b4f5-49fd-b68e-fcb334feec57,Retail Target Achievement – MINI,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,40a39dca-2385-471a-a2f5-9d5a462f6965,Retail Target Achievement – MINI,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,817a392b-4ed0-44cb-b04b-0e5d3ae94da3,Retail Target Achievement – MINI,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,551b3ca3-fb2f-4635-be7c-6b322a31e6e9,Retail Target Achievement – MINI,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,8dbc8c0e-26eb-4273-8359-83f99e83607e,Retail Target Achievement – MINI,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,d081493a-30db-403e-be65-fd7b2fbd7cfe,Retail Target Achievement – MINI,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,85ca3c99-eca6-4e2e-bbe4-41484aaca4eb,Retail Growth YoY – MINI,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,a063450d-dcd7-4fc0-9eca-5676e9fae90d,Retail Growth YoY – MINI,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,bcd9d1fd-56f8-41eb-a69c-c5b78fa21702,Retail Growth YoY – MINI,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,265aaad6-ff09-4cc5-bfbb-21fc1a3bfd68,Retail Growth YoY – MINI,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,4710d954-ceb5-4084-b668-87d7a806be47,Retail Growth YoY – MINI,May'26,0,0,0,0,0,0,0,0,0,0,0
+,1adbd094-42fb-4c13-a90a-6d3306b4a18d,Retail Growth YoY – MINI,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,efe25ad0-6eab-4902-82aa-f5afe341006f,Retail Growth YoY – MINI,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,e63e0eca-fa53-464f-9d17-59e2ef7df291,Retail Growth YoY – MINI,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,2b10f04e-670c-4755-9184-cd48b27134a5,Retail Growth YoY – MINI,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,cfb9e083-dfee-4ef9-a1ef-c0fe246a8c3e,Retail Growth YoY – MINI,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,07d6f44d-bb08-469b-ae57-f804f9b7fa41,Retail Growth YoY – MINI,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,189e81eb-4f33-460e-bb34-04887ee55e43,Retail Growth YoY – MINI,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,cea9da2d-4623-4852-b71c-c6bcae0a2af5,Enquiry Target Achievement,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,ec8f84d9-a582-484c-af67-b339ed77a156,Enquiry Target Achievement,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,7c28b12b-3dc7-4304-9978-d9e911c60073,Enquiry Target Achievement,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,9a457f5d-92e0-4c25-a414-a282b324ea98,Enquiry Target Achievement,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,97742fbd-dd97-4923-94b2-d976bef3646b,Enquiry Target Achievement,May'26,0,0,0,0,0,0,0,0,0,0,0
+,a04c9c11-be02-4d1b-9f81-d15dcb0d2cd0,Enquiry Target Achievement,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,e9049ca2-c3e7-4781-964d-78e2516c24e1,Enquiry Target Achievement,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,74d751a6-9fee-4752-b562-6749f2278003,Enquiry Target Achievement,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,f1183825-27b7-4c25-850f-5e94cd2dba06,Enquiry Target Achievement,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,1813bf4c-6a88-4a12-9772-357af7978a84,Enquiry Target Achievement,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,408a7e63-e4b9-4fb9-931e-98a20b849919,Enquiry Target Achievement,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,d132b50e-99ae-462a-a85e-45ebc3e62a1a,Enquiry Target Achievement,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,17883533-7eee-4645-a411-0df0fc075686,YoY Enquiry Growth,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,65dde4fe-00f6-49b8-b56f-28c16d80c850,YoY Enquiry Growth,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,860488de-d621-4912-ab4a-793969efec69,YoY Enquiry Growth,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,68e2daca-fd83-49fc-8462-19a84d508214,YoY Enquiry Growth,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,7d42f040-8477-4f22-9c1e-0e16874720fe,YoY Enquiry Growth,May'26,0,0,0,0,0,0,0,0,0,0,0
+,71f20182-dfff-4676-bafd-8d3e347de6ce,YoY Enquiry Growth,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,77ed710a-d3c0-48d6-aae5-81273ea60413,YoY Enquiry Growth,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,c9669a3f-c40a-4fa8-88e9-d0baa88a3152,YoY Enquiry Growth,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,2d5b4bc1-5d8a-4871-a435-dba68f7133a5,YoY Enquiry Growth,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,e59f868b-1429-4317-8e34-a8fe1e2b9613,YoY Enquiry Growth,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,34b59546-dac8-4a7d-adf5-c990f94bdced,YoY Enquiry Growth,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,a37bf00a-473a-4142-bf6d-275f564d1051,YoY Enquiry Growth,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,abbdac23-16e4-4dd1-938a-1f963a96b9d7,Test Drive Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,e7ee5802-18e1-406a-b30a-f938bde35664,Test Drive Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,6b55902b-fd2d-4538-9e87-9dab17c83dc1,Test Drive Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,62c59af8-2f30-423b-be5f-3778cdfbee9f,Test Drive Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,ce00cbd0-3ca5-4bba-a409-aab8016f0a67,Test Drive Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
+,516f44e9-3a39-4326-a93c-7123d6503929,Test Drive Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,fed6aa93-98f9-46e1-9899-c7ff89e18cbc,Test Drive Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,2fe92910-4d27-45aa-b048-4b6b3c8e285b,Test Drive Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,8b0bba6f-8a86-4e09-bdc6-c6f1fcb4f745,Test Drive Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,31ef9fea-32b8-4243-8503-0c65fdf8b7ea,Test Drive Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,5953f5f5-472e-4037-acf7-a8b919ac8fe1,Test Drive Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,0689684a-52ee-441b-a523-3f8ad5f3f9e4,Test Drive Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,d9cc6cf7-1c93-49e4-99db-997bb1b9680d,Booking Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,efb70794-d857-490a-b2e4-f700fcab7588,Booking Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,58d76ede-fc91-4623-8336-ce8b737324c0,Booking Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,bfcec677-baf4-4c07-ac3d-40ffdcc77c7a,Booking Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,e317eded-0e43-40fa-b3af-c1e140937a57,Booking Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
+,dd818b15-e86a-4341-b5c4-bad8fabe79a6,Booking Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,69cec54a-9036-40bc-a06b-073769a70aad,Booking Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,46549169-1230-43fd-8a8a-88bf03fca98a,Booking Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,a759550e-b4c9-48bd-9633-0db399ba91e3,Booking Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,d0518c85-1bb1-42ae-a222-100d62c194ff,Booking Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,bcb95a20-16c5-4080-984e-432fdef73d57,Booking Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,43a6bbce-120a-4e92-be76-2b6f4d871290,Booking Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,bec82e05-591c-48fe-bf6a-6d3f509dd704,Walk-In Conversion,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,ceaf57e6-f4eb-4897-80f8-adb00d9c41b3,Walk-In Conversion,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,45f3d94a-b458-4233-ae95-716d5cb0259f,Walk-In Conversion,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,9e63165c-46d0-4ac8-b2ec-d3757ac92ba0,Walk-In Conversion,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,e07824f5-e35b-4678-abad-dbe81930528b,Walk-In Conversion,May'26,0,0,0,0,0,0,0,0,0,0,0
+,d5a97a01-dbe0-4400-b4cc-7a49a5641522,Walk-In Conversion,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,fce5c082-c458-49cc-b44f-2523ce755576,Walk-In Conversion,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,535a8571-a7e0-4f63-9e2f-3fb42f481637,Walk-In Conversion,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,0beeba22-5e37-4c60-aeda-cec9011110fa,Walk-In Conversion,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,59c10a3a-cede-4d09-ad77-5113e0bd29e8,Walk-In Conversion,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,4395085d-b094-4ad6-8df5-a253a70dff73,Walk-In Conversion,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,52c7341e-6c8d-4092-b3b5-21e4907de0c8,Walk-In Conversion,Dec'26,0,0,0,0,0,0,0,0,0,0,0
+,80dcc9da-6639-4cff-be5d-207e71006af8,BEC Adoption Rate,Jan'26,0,0,0,0,0,0,0,0,0,0,0
+,fe41daea-3941-46f0-99cf-ef01551e439a,BEC Adoption Rate,Feb'26,0,0,0,0,0,0,0,0,0,0,0
+,9446ee8f-6584-47e1-941e-b6ebef9fbfd9,BEC Adoption Rate,Mar'26,0,0,0,0,0,0,0,0,0,0,0
+,81720335-55b1-4da5-b085-a52f102ea5d1,BEC Adoption Rate,Apr'26,0,0,0,0,0,0,0,0,0,0,0
+,007a27f3-b12b-4673-a3b5-404c3c54e9de,BEC Adoption Rate,May'26,0,0,0,0,0,0,0,0,0,0,0
+,db8767d6-e3b2-4c30-9e58-fa1062f4cc4f,BEC Adoption Rate,Jun'26,0,0,0,0,0,0,0,0,0,0,0
+,6bdead6d-0bba-4756-ad89-c586b3222c9e,BEC Adoption Rate,Jul'26,0,0,0,0,0,0,0,0,0,0,0
+,f6924632-4f79-4c34-8e78-18eb6f5198a5,BEC Adoption Rate,Aug'26,0,0,0,0,0,0,0,0,0,0,0
+,b69704c0-2c26-43be-a7b0-9a80a7d2edc0,BEC Adoption Rate,Sept'26,0,0,0,0,0,0,0,0,0,0,0
+,0fb98889-bd87-4ea5-ae4d-f1aca3a7d0d7,BEC Adoption Rate,Oct'26,0,0,0,0,0,0,0,0,0,0,0
+,1d743410-6a49-4859-938d-bb0fd9d978cc,BEC Adoption Rate,Nov'26,0,0,0,0,0,0,0,0,0,0,0
+,59fd3e9d-9ae2-444d-ab93-faaa4414a843,BEC Adoption Rate,Dec'26,0,0,0,0,0,0,0,0,0,0,0
